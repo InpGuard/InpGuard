@@ -108,6 +108,7 @@ This is an assistive privacy screening tool. It does not guarantee full coverage
 
 Release：[GitHub Releases](https://github.com/InpGuard/InpGuard/releases/latest)
 
+
 ## 开源协议 | License
 
 本项目基于 **[MIT 许可证](LICENSE)** 开源，允许自由使用、修改与再分发。
