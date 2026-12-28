@@ -106,7 +106,7 @@ This is an assistive privacy screening tool. It does not guarantee full coverage
 
 ## 下载 | Download
 
-Release：[GitHub Releases](https://github.com/你的用户名/InpGuard)
+Release：https://github.com/InpGuard/InpGuard/releases/latest
 
 ## 开源协议 | License
 
