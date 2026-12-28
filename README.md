@@ -33,4 +33,20 @@ All processing runs locally. No original text is uploaded to the cloud, and ther
 > 以下号码、邮箱、密钥均为虚构演示数据，不对应真实个人或账号。
 
 **原始文本：**
+```
+联系人：张伟，手机 13812345678，身份证 110101199003077758，
+邮箱 zhangwei@example.com，备用邮箱 zhang.wei_2026@test.org，
+API Key sk-ABCdef1234567890abcdef1234567890XYZ，
+访问令牌 Ak_9x-Zp_2026abcdEfghIjklMnopQrstuv，
+项目代号：极光计划，内部资料请勿外发。
+```
+
+**脱敏结果：**
+
+```
+联系人：张伟，手机 [手机号]，身份证 [身份证]，
+邮箱 [邮箱]，备用邮箱 [邮箱]，
+API Key [密钥]，访问令牌 [密钥]，
+项目代号：[敏感词]，内部资料请勿外发。
+```
 
